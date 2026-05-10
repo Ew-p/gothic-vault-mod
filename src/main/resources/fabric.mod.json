@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "gothicvault",
+	"version": "${version}",
+	"name": "Gothic Vault Mod",
+	"description": "Generate Gothic-style ribbed vaults with configurable parameters",
+	"authors": [
+		"GothicVault Team"
+	],
+	"contact": {
+		"homepage": "https://github.com/gothicvault/mod",
+		"sources": "https://github.com/gothicvault/mod"
+	},
+	"license": "MIT",
+	"icon": "assets/gothicvault/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.gothicvault.mod.GothicVaultMod"
+		],
+		"client": [
+			"com.gothicvault.mod.client.ClientModInitializer"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"cloth-config": ">=15.0.0"
+	}
+}
